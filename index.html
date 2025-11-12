@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liste de contacts</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Mini site HTML & CSS présentant une liste de contacts.">
+</head>
+<body>
+  <header>
+    <h1>Liste de contacts</h1>
+    <p>Exemple de site en <strong>HTML & CSS</strong> : balises sémantiques, liste (&lt;ul&gt;/&lt;li&gt;), Flexbox/Grid, couleurs hex/rgb, transitions et animation légère.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="titre-contacts">
+      <h2 id="titre-contacts">Contacts</h2>
+
+      <!-- Liste UL demandée -->
+      <ul class="contacts">
+        <!-- Chaque contact = <li> contenant un <article> sémantique -->
+        <li>
+          <article class="contact">
+            <figure class="portrait">
+              <img src="Images\Daniel.png" alt="Photo de Daniel Pierre">
+              <figcaption>Daniel Pierre</figcaption>
+            </figure>
+
+            <div class="infos">
+              <h3>Daniel Pierre</h3>
+              <p class="meta">Développeur web · Nationalité : Haïtienne</p>
+
+              <!-- On évite d'abuser de <div> et <span> : on utilise <address> -->
+              <address>
+                <p>Tél. : <a href="tel:+50911111111">+509 11 11 11 11</a></p>
+                <p>Email : <a href="mailto:daniel.pierre@example.com">daniel.pierre@example.com</a></p>
+              </address>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="contact">
+            <figure class="portrait">
+              <img src="Images\Marie Louis.jpg" alt="Photo de Marie Louis">
+              <figcaption>Marie Louis</figcaption>
+            </figure>
+            <div class="infos">
+              <h3>Marie Louis</h3>
+              <p class="meta">Administratrice systèmes · Nationalité : Haïtienne</p>
+              <address>
+                <p>Tél. : <a href="tel:+50922222222">+509 22 22 22 22</a></p>
+                <p>Email : <a href="mailto:marie.louis@example.com">marie.louis@example.com</a></p>
+              </address>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="contact">
+            <figure class="portrait">
+              <img src="Images\Jn Robert.png" alt="Photo de Jean Robert">
+              <figcaption>Jean Robert</figcaption>
+            </figure>
+            <div class="infos">
+              <h3>Jean Robert</h3>
+              <p class="meta">Analyste sécurité · Nationalité : Haïtienne</p>
+              <address>
+                <p>Tél. : <a href="tel:+50933333333">+509 33 33 33 33</a></p>
+                <p>Email : <a href="mailto:jean.robert@example.com">jean.robert@example.com</a></p>
+              </address>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="contact">
+            <figure class="portrait">
+              <img src="Images\Sofia.jpg" alt="Photo de Sofia Renard">
+              <figcaption>Sofia Renard</figcaption>
+            </figure>
+            <div class="infos">
+              <h3>Sofia Renard</h3>
+              <p class="meta">UX Designer · Nationalité : Française</p>
+              <address>
+                <p>Tél. : <a href="tel:+33144000000">+33 1 44 00 00 00</a></p>
+                <p>Email : <a href="mailto:sofia.renard@example.com">sofia.renard@example.com</a></p>
+              </address>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="contact">
+            <figure class="portrait">
+              <img src="Images\Cedrick.jpg" alt="Photo de Cedrick Bayard">
+              <figcaption>Cedrick Bayard</figcaption>
+            </figure>
+            <div class="infos">
+              <h3>Cedrick Bayard</h3>
+              <p class="meta">Informatique & Gestion · Nationalité : Haïtienne</p>
+              <address>
+                <p>Tél. : <a href="tel:+50944444444">+509 44 44 44 44</a></p>
+                <p>Email : <a href="mailto:cedrick.bayard@example.com">cedrick.bayard@example.com</a></p>
+              </address>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="a-propos">
+      <h2 id="a-propos">À propos</h2>
+      <!-- Paragraphe demandé entre <p> -->
+      <p>
+        Ce mini-site démontre la structure d’une liste de contacts en HTML/CSS, sans JavaScript.
+        Les cartes utilisent <strong>Flexbox</strong> et un <strong>Grid</strong> responsive, des couleurs en
+        <code>#hex</code> et <code>rgb()</code>, un reset CSS (box-sizing, margin, padding) et des
+        transitions fluides (ombre + légère translation au survol).
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> — Démonstration HTML & CSS</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
